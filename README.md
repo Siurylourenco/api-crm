@@ -54,5 +54,49 @@ CREATE TABLE leads (
     email VARCHAR(100) NOT NULL,
     telefone VARCHAR(20) NOT NULL,
     status VARCHAR(50) DEFAULT 'Novo',
+
+
+2. Rodando o Back-end (Python/FastAPI)
+Abra o terminal na pasta do back-end e execute:
+
+Bash
+# Crie e ative o ambiente virtual
+python -m venv venv
+venv\Scripts\activate # (No Windows)
+
+# Instale as dependências
+pip install fastapi uvicorn mysql-connector-python pyjwt passlib bcrypt==3.2.2
+
+# Inicie o servidor
+uvicorn main:app --reload
+O servidor estará rodando em http://127.0.0.1:8000.
+
+3. Rodando o Front-end (React/Vite)
+Abra um novo terminal na pasta do front-end e execute:
+
+Bash
+# Instale as dependências do Node
+npm install
+
+# Inicie a aplicação
+npm run dev
+Acesse a aplicação no seu navegador pelo link gerado (geralmente http://localhost:5173).
+
+📸 Screenshots
+(Adicione aqui algumas imagens do seu projeto funcionando. Uma da tela de Login e outra do Painel de Leads)
+
+🧠 Aprendizados e Desafios
+Durante o desenvolvimento deste projeto, aprofundei meus conhecimentos em:
+
+Integração ponta a ponta (Full Stack) entre React e FastAPI.
+
+Resolução de problemas de comunicação (CORS e Headers de Autorização).
+
+Implementação prática de Segurança da Informação (Hashing de senhas com limites de bytes e validação de tokens JWT).
+
+Estruturação de Bancos de Dados Relacionais para aplicações SaaS (Isolamento de tabelas).
+
+👩 Autora
+Desenvolvido por Siury Lourenço.
     usuario_email VARCHAR(255) NOT NULL
 );
